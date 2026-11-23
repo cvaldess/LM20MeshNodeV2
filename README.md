@@ -159,12 +159,9 @@ IPC-D-356) and `docs/gen/bom_cpl_pcbway.py` (BOM and placement), using KiCad's P
 - [KiCad 10](https://www.kicad.org/) project: `nrflm20-meshnode.kicad_pro`. The root schematic
   has five sheets: power, MCU, LoRa, GNSS and interface.
 - `libs/`: project symbols, footprints and 3D models. The MS21SF1 and ME31GR02 footprints were
-  converted from Minew's design files (`docs/gen/huellas_minew.py`). The ME54BS13 3D model was
-  drawn from its datasheet (`docs/gen/modelo3d_me54bs13.py`).
-- **3D models of the MS21SF1 and ME31GR02 are not included yet**: they are Minew's files and are
-  waiting for Minew's permission to publish them. The footprints already point to
-  `libs/meshnode.3dshapes/MS21SF1_PCB_V1.0.step` and `libs/meshnode.3dshapes/GNSS_MODULE_1010.step`,
-  so a clone of this repository renders the board without those two modules.
+  converted from Minew's design files (`docs/gen/huellas_minew.py`). Their 3D models are Minew's
+  files, published here with Minew's permission. The ME54BS13 3D model was drawn from its
+  datasheet (`docs/gen/modelo3d_me54bs13.py`).
 - `docs/`: block diagram and schematic drafts (SVG). `docs/gen/` has the Python scripts used
   during the design.
 - `lista_compra.txt`: shopping list (in Spanish).
