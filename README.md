@@ -19,8 +19,6 @@ phone over Bluetooth LE.
 > repository. A Meshtastic firmware
 > variant for revision 0.1 is under review as a draft: see [Meshtastic firmware](#meshtastic-firmware).
 
-<a href="https://www.pcbway.com/project/shareproject/LM20MeshNode_V2_18401d35.html"><img src="https://www.pcbway.com/project/img/images/frompcbway-1220.png" alt="PCB from PCBWay" /></a>
-
 ## Features
 
 - **MCU:** Minew [nRF54LM20A-ME54BS13](https://en.minewsemi.com/bluetooth-module/nrf54lm20a-me54bs13) (nRF54LM20A, Bluetooth LE with integrated antenna), USB-C to the
